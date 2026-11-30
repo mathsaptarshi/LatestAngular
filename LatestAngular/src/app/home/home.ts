@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
+import { ExperienceTimeline } from './experience-timeline';
 
 @Component({
   selector: 'app-home',
-  imports: [],
+  imports: [ExperienceTimeline],
   templateUrl: './home.html',
   styleUrl: './home.css',
 })
